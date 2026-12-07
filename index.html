@@ -1,0 +1,3241 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Instituto Marina Feld | Estética Avançada em Nova Mutum - MT</title>
+  <meta name="description" content="Estética avançada em Nova Mutum - MT: harmonização estrutural, melasma, emagrecimento, botox, laser e preenchimento labial. Método Lapydare®, 13 anos. Agende sua avaliação pelo WhatsApp." />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Instituto Marina Feld Estética e Saúde" />
+  <meta property="og:title" content="Instituto Marina Feld | Estética Avançada em Nova Mutum - MT" />
+  <meta property="og:description" content="Estética avançada em Nova Mutum - MT: harmonização estrutural, melasma, emagrecimento, botox, laser e preenchimento labial. Método Lapydare®, 13 anos. Agende sua avaliação pelo WhatsApp." />
+  <meta property="og:image" content="logo-2.png" />
+
+  <!-- Único recurso externo permitido: Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      /* Paleta oficial do Instituto Marina Feld */
+      --brand-mauve: #744B53;       /* Malva / Ameixa institucional */
+      --brand-mauve-dark: #5C3A41;
+      --brand-nude: #DBCAC3;        /* Nude rosado claro */
+      --brand-nude-light: #F7F1EE;  /* Fundo claro derivado do nude */
+      --brand-nude-soft: #EFE3DD;   /* Fundo secundário derivado do nude */
+      --brand-wine: #7A343C;        /* Vinho bordô principal */
+      --brand-wine-dark: #5B242B;
+      --bg-white: #FFFFFF;
+      --ink: #2C1D20;
+      --ink-muted: #5F4A4E;
+      --border-soft: rgba(116, 75, 83, 0.22);
+      --border-nude: rgba(219, 202, 195, 0.55);
+      --wine-soft: rgba(122, 52, 60, 0.08);
+      --mauve-soft: rgba(116, 75, 83, 0.12);
+      --whatsapp: #25D366;
+      --whatsapp-dark: #1EB858;
+      --radius-lg: 22px;
+      --radius-md: 16px;
+      --radius-pill: 999px;
+      --shadow-card: 0 14px 34px -18px rgba(44, 29, 32, 0.2);
+      --shadow-wine: 0 12px 26px -10px rgba(122, 52, 60, 0.48);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      max-width: 100%;
+      overflow-x: clip;
+    }
+
+    body {
+      position: relative;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--brand-nude-light);
+      color: var(--ink);
+      line-height: 1.6;
+      max-width: 100%;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Marca d'água circular com logo-1 + fallback SVG */
+    .bg-watermark {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .bg-watermark img {
+      width: min(74vw, 540px);
+      height: auto;
+      opacity: 0.07;
+      object-fit: contain;
+      mix-blend-mode: multiply;
+      user-select: none;
+    }
+
+    .bg-watermark svg {
+      display: none;
+      width: min(74vw, 520px);
+      height: auto;
+      opacity: 0.065;
+      color: var(--brand-mauve);
+      user-select: none;
+    }
+
+    .bg-watermark.img-failed img {
+      display: none;
+    }
+
+    .bg-watermark.img-failed svg {
+      display: block;
+    }
+
+    .site-header, main, .site-footer, .whatsapp-float {
+      position: relative;
+    }
+
+    main, .site-footer {
+      z-index: 1;
+    }
+
+    h1, h2, h3, .font-serif {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      line-height: 1.12;
+      color: var(--ink);
+    }
+
+    img, video {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible {
+      outline: 2px solid var(--brand-wine);
+      outline-offset: 2px;
+    }
+
+    section[id], footer[id] {
+      scroll-margin-top: 126px;
+    }
+
+    @media (min-width: 1024px) {
+      section[id], footer[id] {
+        scroll-margin-top: 94px;
+      }
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    @media (min-width: 640px) {
+      .container {
+        padding: 0 20px;
+      }
+    }
+
+    /* Botões padronizados na paleta oficial */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 12px 22px;
+      border-radius: var(--radius-pill);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.9rem;
+      font-weight: 600;
+      line-height: 1.2;
+      letter-spacing: 0.01em;
+      cursor: pointer;
+      border: 1px solid transparent;
+      text-align: center;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, background-color 0.22s ease, border-color 0.22s ease, color 0.22s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn:active {
+      transform: translateY(0);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--brand-wine) 0%, var(--brand-wine-dark) 100%);
+      color: #FFFFFF;
+      border-color: rgba(219, 202, 195, 0.35);
+      box-shadow: var(--shadow-wine);
+    }
+
+    .btn-primary:hover {
+      background: linear-gradient(135deg, #8A3B44 0%, var(--brand-wine) 100%);
+      box-shadow: 0 16px 32px -10px rgba(122, 52, 60, 0.6);
+    }
+
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.95);
+      color: var(--brand-wine);
+      border-color: var(--border-soft);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--brand-wine);
+      background: var(--brand-nude-soft);
+    }
+
+    .btn-nude {
+      background: var(--brand-nude);
+      color: var(--brand-wine-dark);
+      border-color: var(--brand-nude);
+      box-shadow: 0 10px 24px -10px rgba(28, 15, 18, 0.45);
+    }
+
+    .btn-nude:hover {
+      background: #E7D8D2;
+      color: var(--brand-wine-dark);
+    }
+
+    .btn-outline-light {
+      background: transparent;
+      color: var(--brand-nude);
+      border-color: rgba(219, 202, 195, 0.55);
+    }
+
+    .btn-outline-light:hover {
+      background: rgba(219, 202, 195, 0.14);
+      border-color: var(--brand-nude);
+      color: #FFFFFF;
+    }
+
+    .btn-full {
+      width: 100%;
+    }
+
+    /* 1. TOPO LIMPO */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(247, 241, 238, 0.97);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .header-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      padding: 10px 0 8px;
+    }
+
+    .header-top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      width: 100%;
+      min-width: 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .brand-logo-wrap {
+      height: 44px;
+      min-width: 44px;
+      padding: 4px 8px;
+      border-radius: 12px;
+      background: var(--bg-white);
+      border: 1px solid var(--border-soft);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      flex-shrink: 0;
+      color: var(--brand-wine);
+    }
+
+    .brand-logo-wrap img {
+      height: 100%;
+      width: auto;
+      object-fit: contain;
+      mix-blend-mode: multiply;
+    }
+
+    .brand-logo-wrap svg {
+      display: none;
+      width: 28px;
+      height: 28px;
+    }
+
+    .brand-logo-wrap.img-failed img {
+      display: none;
+    }
+
+    .brand-logo-wrap.img-failed svg {
+      display: block;
+    }
+
+    .brand-text {
+      min-width: 0;
+    }
+
+    .brand-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 700;
+      font-size: 1.15rem;
+      line-height: 1.08;
+      color: var(--brand-wine-dark);
+      white-space: nowrap;
+    }
+
+    .brand-sub {
+      font-size: 0.66rem;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--brand-mauve);
+      font-weight: 700;
+      margin-top: 2px;
+      white-space: nowrap;
+    }
+
+    @media (min-width: 768px) {
+      .brand-logo-wrap {
+        height: 48px;
+        min-width: 48px;
+        padding: 5px 10px;
+      }
+      .brand-title {
+        font-size: 1.32rem;
+      }
+    }
+
+    /* Navegação rápida (pills) */
+    .quick-nav {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      overflow-x: auto;
+      overflow-y: hidden;
+      padding: 2px 0 2px;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+
+    .quick-nav::-webkit-scrollbar {
+      display: none;
+    }
+
+    .quick-nav-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 34px;
+      white-space: nowrap;
+      flex-shrink: 0;
+      padding: 6px 13px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border-soft);
+      background: var(--bg-white);
+      color: var(--brand-mauve);
+      font-size: 0.78rem;
+      font-weight: 600;
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .quick-nav-link:hover {
+      border-color: var(--brand-wine);
+      color: var(--brand-wine);
+      background: var(--brand-nude-soft);
+    }
+
+    .quick-nav-link.active {
+      background: var(--brand-wine);
+      border-color: var(--brand-wine);
+      color: #FFFFFF;
+    }
+
+    @media (min-width: 1024px) {
+      .header-inner {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        min-height: 76px;
+        padding: 10px 0;
+        gap: 20px;
+      }
+      .header-top-row {
+        width: auto;
+        flex: 0 0 auto;
+      }
+      .quick-nav {
+        width: auto;
+        flex: 0 1 auto;
+        overflow: visible;
+        padding: 0;
+        justify-content: flex-end;
+      }
+    }
+
+    /* 2. HERO (MODELO CLÁSSICO MANTIDO + VÍDEO GRANDE COM VINHETA SUAVE) */
+    .hero {
+      padding: 40px 0 60px;
+      background: linear-gradient(180deg, rgba(247, 241, 238, 0.9) 0%, rgba(239, 227, 221, 0.93) 100%);
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .hero h1.hero-title {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 1.85rem;
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin-bottom: 14px;
+    }
+
+    .hero h1.hero-title em {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-weight: 600;
+      font-size: 1.25em; /* <-- Linha que aumenta o Você é. */
+      color: var(--brand-wine);
+    }
+
+    .method-box {
+      background: rgba(255, 255, 255, 0.96);
+      border: 1px solid var(--border-soft);
+      border-left: 4px solid var(--brand-wine);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      margin-bottom: 18px;
+      max-width: 580px;
+    }
+
+    .method-box-title {
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--brand-wine);
+      margin-bottom: 4px;
+    }
+
+    .method-box p {
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+    }
+
+    .hero-lead {
+      font-size: 0.98rem;
+      color: var(--ink-muted);
+      margin-bottom: 24px;
+      max-width: 580px;
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .hero-meta {
+      margin-top: 22px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border-soft);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 22px;
+      font-size: 0.84rem;
+      color: var(--brand-mauve);
+      font-weight: 600;
+    }
+
+    .hero-meta span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Hero video grande: vinheta suave que se funde ao fundo */
+    .hero-media {
+      position: relative;
+      border-radius: 32px;
+      overflow: visible;
+      background: transparent;
+      border: none;
+      box-shadow: none;
+    }
+
+    .hero-media video,
+    .hero-media img {
+      width: 100%;
+      height: 340px;
+      object-fit: cover;
+      display: block;
+      border-radius: 32px;
+      opacity: 0.97;
+      box-shadow: 0 24px 48px -22px rgba(44, 29, 32, 0.35);
+      -webkit-mask-image: radial-gradient(ellipse 97% 97% at 50% 50%, #000 60%, transparent 99%);
+      mask-image: radial-gradient(ellipse 97% 97% at 50% 50%, #000 60%, transparent 99%);
+    }
+
+    .hero-media::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: linear-gradient(180deg, rgba(247, 241, 238, 0.16) 0%, transparent 22%, transparent 78%, rgba(247, 241, 238, 0.20) 100%);
+      border-radius: 32px;
+      z-index: 1;
+    }
+
+    .hero-media .hero-fallback-img {
+      display: none;
+    }
+
+    .hero-media.video-failed video {
+      display: none;
+    }
+
+    .hero-media.video-failed .hero-fallback-img {
+      display: block;
+    }
+
+    .hero-badge {
+      position: absolute;
+      z-index: 2;
+      bottom: 14px;
+      left: 14px;
+      right: 14px;
+      background: rgba(116, 75, 83, 0.96);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--brand-nude);
+      border-radius: 14px;
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .hero-badge strong {
+      font-size: 0.92rem;
+      color: #FFFFFF;
+      display: block;
+    }
+
+    .hero-badge small {
+      font-size: 0.78rem;
+      color: var(--brand-nude);
+    }
+
+    .stars {
+      color: var(--brand-nude);
+      font-size: 0.95rem;
+      letter-spacing: 1px;
+      white-space: nowrap;
+    }
+
+    @media (min-width: 640px) {
+      .hero-ctas {
+        flex-direction: row;
+        align-items: center;
+      }
+      .hero-media video,
+      .hero-media img {
+        height: 430px;
+      }
+    }
+
+    @media (min-width: 960px) {
+      .hero {
+        padding: 68px 0 80px;
+      }
+      .hero-grid {
+        grid-template-columns: 1.12fr 0.88fr;
+        gap: 48px;
+      }
+      .hero h1.hero-title {
+        font-size: 2.55rem;
+      }
+      .hero-media video,
+      .hero-media img {
+        height: 480px;
+      }
+    }
+
+    /* Seções padrão */
+    .section {
+      padding: 64px 0;
+    }
+
+    .section-white {
+      background: rgba(255, 255, 255, 0.93);
+    }
+
+    .section-nude {
+      position: relative;
+      overflow: hidden;
+      background: rgba(239, 227, 221, 0.93);
+      border-top: 1px solid var(--border-soft);
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .section-nude > .container {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Logo-1 decorativo de fundo nas seções */
+    .section-bg-logo {
+      position: absolute;
+      right: -38px;
+      bottom: -34px;
+      width: clamp(210px, 28vw, 340px);
+      pointer-events: none;
+      user-select: none;
+      z-index: 0;
+    }
+
+    .section-bg-logo img {
+      width: 100%;
+      height: auto;
+      opacity: 0.1;
+      mix-blend-mode: multiply;
+    }
+
+    .section-bg-logo svg {
+      display: none;
+      width: 100%;
+      height: auto;
+      opacity: 0.08;
+      color: var(--brand-mauve);
+    }
+
+    .section-bg-logo.img-failed img {
+      display: none;
+    }
+
+    .section-bg-logo.img-failed svg {
+      display: block;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 40px;
+    }
+
+    .section-kicker {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--brand-wine);
+      margin-bottom: 8px;
+    }
+
+    .section-header h2 {
+      font-size: 2.15rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .section-header p {
+      font-size: 0.96rem;
+      color: var(--ink-muted);
+    }
+
+    @media (min-width: 768px) {
+      .section {
+        padding: 80px 0;
+      }
+      .section-header h2 {
+        font-size: 2.75rem;
+      }
+    }
+
+    /* 3. SERVIÇOS */
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .service-card {
+      background: var(--brand-nude-light);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--brand-wine);
+      box-shadow: 0 22px 42px -18px rgba(44, 29, 32, 0.26);
+    }
+
+    .service-card.featured {
+      background: var(--bg-white);
+      border: 1.5px solid var(--brand-mauve);
+    }
+
+    .service-img {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+      background: var(--brand-nude-soft);
+      opacity: 0.92;
+      filter: saturate(0.96) brightness(1.02);
+    }
+
+    .service-body {
+      padding: 20px 22px 22px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+      justify-content: space-between;
+    }
+
+    .service-tag {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--brand-nude);
+      background: var(--brand-mauve);
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      margin-bottom: 8px;
+      width: fit-content;
+    }
+
+    .service-body h3 {
+      font-size: 1.46rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .service-body p {
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+      margin-bottom: 18px;
+    }
+
+    .service-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      min-height: 42px;
+      padding: 10px 16px;
+      border-radius: 12px;
+      background: var(--bg-white);
+      border: 1px solid var(--border-soft);
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--brand-wine);
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .service-link:hover {
+      background: var(--brand-wine);
+      border-color: var(--brand-wine);
+      color: #FFFFFF;
+      transform: translateY(-1px);
+    }
+
+    .service-card.featured .service-link {
+      background: var(--brand-wine);
+      border-color: var(--brand-wine);
+      color: #FFFFFF;
+    }
+
+    .service-card.featured .service-link:hover {
+      background: var(--brand-wine-dark);
+      border-color: var(--brand-wine-dark);
+    }
+
+    @media (min-width: 640px) {
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 980px) {
+      .services-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+      }
+    }
+
+    /* 4. O QUE TE INCOMODA? */
+    .concerns-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .concern-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 24px 22px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+    }
+
+    .concern-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--brand-wine);
+      box-shadow: 0 20px 38px -18px rgba(44, 29, 32, 0.24);
+    }
+
+    .concern-card h3 {
+      font-size: 1.48rem;
+      font-weight: 700;
+      color: var(--brand-wine-dark);
+      margin-bottom: 8px;
+    }
+
+    .concern-card p {
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+    }
+
+    .concern-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 40px;
+      padding: 8px 15px;
+      border-radius: var(--radius-pill);
+      background: var(--brand-nude-light);
+      border: 1px solid var(--border-soft);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--brand-wine);
+      width: fit-content;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .concern-cta:hover {
+      background: var(--brand-wine);
+      border-color: var(--brand-wine);
+      color: #FFFFFF;
+    }
+
+    @media (min-width: 640px) {
+      .concerns-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .concerns-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    /* Bloco de pré-atendimento ao final da seção #queixas (barra alongada e compacta) */
+    .pre-atendimento-box {
+      margin-top: 26px;
+      background: var(--bg-white);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 20px 22px;
+      text-align: center;
+      box-shadow: var(--shadow-card);
+      width: 100%;
+    }
+
+    .pre-atendimento-box h3 {
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: var(--brand-wine-dark);
+      margin-bottom: 6px;
+    }
+
+    .pre-atendimento-box p {
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+      max-width: 760px;
+      margin: 0 auto 14px;
+    }
+
+    @media (min-width: 768px) {
+      .pre-atendimento-box {
+        padding: 22px 32px;
+      }
+    }
+
+    /* 5. POR QUE ESCOLHER O INSTITUTO + CASAL LAPIDADOR / EQUIPE / PORTAL LIVE */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .pillar-card {
+      background: var(--brand-nude-light);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 24px 22px;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+    }
+
+    .pillar-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--brand-wine);
+      box-shadow: 0 20px 38px -18px rgba(44, 29, 32, 0.24);
+    }
+
+    .pillar-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--brand-mauve);
+      color: var(--brand-nude);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.95rem;
+      margin-bottom: 14px;
+    }
+
+    .pillar-card h3 {
+      font-size: 1.42rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .pillar-card p {
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+    }
+
+    @media (min-width: 640px) {
+      .pillars-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 980px) {
+      .pillars-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+      }
+    }
+
+    /* Casal Lapidador & Equipe com vinheta escura compatível com as fotos */
+    .team-showcase {
+      margin-top: 32px;
+      background: var(--brand-nude-light);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 26px 22px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .team-showcase-header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 24px;
+    }
+
+    .team-showcase-header h3 {
+      font-size: 1.85rem;
+      font-weight: 700;
+      color: var(--brand-wine-dark);
+      margin-bottom: 6px;
+    }
+
+    .team-showcase-header p {
+      font-size: 0.94rem;
+      color: var(--ink-muted);
+    }
+
+    .team-portraits-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .portrait-card {
+      background: #1C0D10;
+      border: 1.5px solid rgba(219, 202, 195, 0.45);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: 0 18px 34px -18px rgba(28, 13, 16, 0.55);
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Equipe em 9:16: foto inteira, sem cortar cabeça/corpo, fundo vinho escuro */
+    .portrait-frame {
+      position: relative;
+      height: auto;
+      aspect-ratio: 9 / 16;
+      background: linear-gradient(180deg, #4A242B 0%, #1C0D10 100%);
+      overflow: hidden;
+    }
+
+    .portrait-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: 50% 100%;
+      opacity: 0.96;
+      transform: scale(1);
+      transform-origin: 50% 40%;
+      transition: transform 0.6s ease;
+      -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 86%, transparent 100%);
+      mask-image: linear-gradient(180deg, #000 0%, #000 86%, transparent 100%);
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .portrait-card:hover .portrait-frame img {
+        transform: scale(1.07);
+      }
+    }
+
+    .portrait-frame::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: linear-gradient(180deg, transparent 70%, rgba(28, 13, 16, 0.28) 100%);
+    }
+
+    .portrait-body {
+      padding: 16px 18px 20px;
+      background: linear-gradient(180deg, #1A0C0F 0%, #2B1419 100%);
+      color: #FFFFFF;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .portrait-role {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--brand-nude);
+    }
+
+    .portrait-body h4 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #FFFFFF;
+      line-height: 1.1;
+      margin-top: 2px;
+    }
+
+    .portrait-body p {
+      font-size: 0.86rem;
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    @media (min-width: 640px) {
+      .team-portraits-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 980px) {
+      .team-showcase {
+        padding: 32px;
+      }
+      .team-portraits-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 22px;
+      }
+    }
+
+    /* Matéria Portal Live */
+    .press-card {
+      margin-top: 24px;
+      background: var(--bg-white);
+      border: 1.5px solid var(--brand-mauve);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: var(--shadow-card);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 22px;
+      align-items: center;
+    }
+
+    /* Portal Live em 9:16: imagem inteira, sem cortar o texto de baixo */
+    .press-media-wrap {
+      position: relative;
+      border-radius: 20px;
+      overflow: hidden;
+      background: #231115;
+      border: 1px solid var(--border-soft);
+      aspect-ratio: 9 / 16;
+      max-width: 340px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .press-media-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      background: #231115;
+      opacity: 0.96;
+    }
+
+    .press-kicker {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--brand-wine);
+      background: var(--brand-nude-soft);
+      padding: 4px 12px;
+      border-radius: var(--radius-pill);
+      margin-bottom: 10px;
+    }
+
+    .press-content h3 {
+      font-size: 1.72rem;
+      font-weight: 700;
+      color: var(--brand-wine-dark);
+      margin-bottom: 10px;
+    }
+
+    .press-content p {
+      font-size: 0.94rem;
+      color: var(--ink-muted);
+      margin-bottom: 18px;
+    }
+
+    @media (min-width: 820px) {
+      .press-card {
+        grid-template-columns: 0.85fr 1.15fr;
+        padding: 26px;
+        gap: 28px;
+      }
+    }
+
+    .highlight-banner {
+      margin-top: 28px;
+      background: var(--brand-mauve);
+      color: #FFFFFF;
+      border: 1.5px solid var(--brand-nude);
+      border-radius: var(--radius-lg);
+      padding: 26px 22px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .highlight-top-row {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid rgba(219, 202, 195, 0.28);
+    }
+
+    .award-badge-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .award-logo-box {
+      width: 112px;
+      height: 74px;
+      background: var(--bg-white);
+      border: 1px solid var(--brand-nude);
+      border-radius: 14px;
+      padding: 8px 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .award-logo-box img {
+      max-height: 100%;
+      max-width: 100%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+    }
+
+    .award-fallback-label {
+      display: none;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      line-height: 1.05;
+      color: var(--brand-wine);
+      text-align: center;
+    }
+
+    .award-logo-box.img-failed img {
+      display: none;
+    }
+
+    .award-logo-box.img-failed .award-fallback-label {
+      display: block;
+    }
+
+    .emblem-badge-box {
+      height: 74px;
+      min-width: 68px;
+      padding: 6px 12px;
+      background: var(--bg-white);
+      border: 1px solid var(--brand-nude);
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: var(--brand-wine);
+    }
+
+    .emblem-badge-box img {
+      height: 100%;
+      width: auto;
+      object-fit: contain;
+      mix-blend-mode: multiply;
+    }
+
+    .emblem-badge-box svg {
+      display: none;
+      width: 42px;
+      height: 42px;
+    }
+
+    .emblem-badge-box.img-failed img {
+      display: none;
+    }
+
+    .emblem-badge-box.img-failed svg {
+      display: block;
+    }
+
+    .award-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: #FFFFFF;
+      line-height: 1.1;
+    }
+
+    .award-sub {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--brand-nude);
+      margin-top: 4px;
+    }
+
+    .team-highlights-row {
+      padding-top: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .team-highlights-label {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--brand-nude);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .team-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .team-btn {
+      min-height: 40px;
+      padding: 9px 18px;
+      font-size: 0.84rem;
+    }
+
+    @media (min-width: 768px) {
+      .highlight-banner {
+        padding: 32px;
+      }
+      .highlight-top-row {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .team-highlights-row {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    /* 6. COMO FUNCIONA */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .step-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 28px 24px;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+    }
+
+    .step-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--brand-wine);
+      box-shadow: 0 20px 38px -18px rgba(44, 29, 32, 0.24);
+    }
+
+    .step-number {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: var(--brand-wine);
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 0.95rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+    }
+
+    .step-card h3 {
+      font-size: 1.48rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .step-card p {
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+    }
+
+    .steps-cta {
+      text-align: center;
+      margin-top: 34px;
+    }
+
+    @media (min-width: 768px) {
+      .steps-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+      }
+    }
+
+    /* 7. HORÁRIO E LOCALIZAÇÃO */
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 22px;
+    }
+
+    .info-card {
+      background: var(--brand-nude-light);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 28px 24px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+      transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+    }
+
+    .info-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--brand-wine);
+      box-shadow: 0 20px 38px -18px rgba(44, 29, 32, 0.24);
+    }
+
+    .info-card h3 {
+      font-size: 1.65rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .info-line {
+      font-size: 0.95rem;
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+
+    .info-note {
+      font-size: 0.86rem;
+      color: var(--ink-muted);
+    }
+
+    @media (min-width: 768px) {
+      .info-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 26px;
+      }
+    }
+
+    /* 8. PERGUNTAS FREQUENTES */
+    .faq-list {
+      max-width: 780px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .faq-item {
+      background: var(--bg-white);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .faq-question {
+      width: 100%;
+      background: transparent;
+      border: none;
+      padding: 20px 22px;
+      text-align: left;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: var(--ink);
+      cursor: pointer;
+    }
+
+    .faq-icon {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--brand-nude-soft);
+      color: var(--brand-wine);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-weight: 700;
+      transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+    }
+
+    .faq-question:hover .faq-icon {
+      background: var(--brand-wine);
+      color: #FFFFFF;
+    }
+
+    .faq-item.open .faq-icon {
+      transform: rotate(45deg);
+      background: var(--brand-wine);
+      color: #FFFFFF;
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.28s ease;
+    }
+
+    .faq-answer p {
+      padding: 0 22px 20px;
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+    }
+
+    /* 9. RODAPÉ OFICIAL (#744B53) — PROPORÇÃO DELICADA */
+    .site-footer {
+      position: relative;
+      overflow: hidden;
+      background: var(--brand-mauve);
+      color: #FFFFFF;
+      border-top: 2px solid var(--brand-nude);
+      padding: 32px 0 22px;
+    }
+
+    .site-footer > .container {
+      position: relative;
+      z-index: 1;
+    }
+
+    .footer-bg-logo {
+      position: absolute;
+      right: -24px;
+      bottom: -28px;
+      width: clamp(190px, 24vw, 290px);
+      pointer-events: none;
+      user-select: none;
+      z-index: 0;
+    }
+
+    .footer-bg-logo img {
+      width: 100%;
+      height: auto;
+      opacity: 0.1;
+      mix-blend-mode: soft-light;
+    }
+
+    .footer-bg-logo svg {
+      display: none;
+      width: 100%;
+      height: auto;
+      opacity: 0.08;
+      color: var(--brand-nude);
+    }
+
+    .footer-bg-logo.img-failed img {
+      display: none;
+    }
+
+    .footer-bg-logo.img-failed svg {
+      display: block;
+    }
+
+    .footer-brand-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 11px;
+      margin-bottom: 10px;
+    }
+
+    .footer-logo-wrap {
+      height: 48px;
+      min-width: 48px;
+      padding: 5px 9px;
+      background: var(--bg-white);
+      border: 1px solid var(--brand-nude);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: var(--brand-wine);
+    }
+
+    .footer-logo-wrap img {
+      height: 100%;
+      width: auto;
+      object-fit: contain;
+      mix-blend-mode: multiply;
+    }
+
+    .footer-logo-wrap svg {
+      display: none;
+      width: 30px;
+      height: 30px;
+    }
+
+    .footer-logo-wrap.img-failed img {
+      display: none;
+    }
+
+    .footer-logo-wrap.img-failed svg {
+      display: block;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid rgba(219, 202, 195, 0.25);
+    }
+
+    .footer-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.24rem;
+      font-weight: 700;
+      color: #FFFFFF;
+      line-height: 1.1;
+    }
+
+    .footer-subtitle {
+      font-size: 0.78rem;
+      color: var(--brand-nude);
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    .footer-text {
+      font-size: 0.8rem;
+      line-height: 1.48;
+      color: rgba(255, 255, 255, 0.86);
+      margin-bottom: 3px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    .footer-links .btn {
+      min-height: 38px;
+      padding: 8px 16px;
+      font-size: 0.8rem;
+    }
+
+    .footer-bottom {
+      padding-top: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 0.73rem;
+      color: var(--brand-nude);
+    }
+
+    @media (min-width: 768px) {
+      .footer-grid {
+        grid-template-columns: 1.25fr 0.75fr;
+        align-items: center;
+      }
+      .footer-bottom {
+        flex-direction: row;
+        justify-content: space-between;
+      }
+    }
+
+    /* Modal de pré-atendimento (3 passos) */
+    .pre-modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      background: rgba(44, 29, 32, 0.62);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+    }
+
+    .pre-modal-backdrop.is-open {
+      display: flex;
+    }
+
+    .pre-modal-card {
+      position: relative;
+      width: 100%;
+      max-width: 520px;
+      max-height: 90vh;
+      overflow-y: auto;
+      background: var(--bg-white);
+      border: 1px solid var(--border-soft);
+      border-radius: 24px;
+      padding: 22px 20px 24px;
+      box-shadow: 0 24px 60px -18px rgba(44, 29, 32, 0.45);
+      color: var(--ink);
+    }
+
+    @media (min-width: 640px) {
+      .pre-modal-card {
+        padding: 26px 28px 28px;
+      }
+    }
+
+    .pre-modal-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .pre-modal-top-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 36px;
+    }
+
+    .pre-modal-back {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid var(--border-soft);
+      background: var(--brand-nude-light);
+      color: var(--brand-wine);
+      font-size: 1.25rem;
+      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .pre-modal-back:hover {
+      background: var(--brand-wine);
+      border-color: var(--brand-wine);
+      color: #FFFFFF;
+    }
+
+    .pre-modal-back[hidden] {
+      display: none;
+    }
+
+    .pre-modal-dots {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .pre-modal-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--brand-nude);
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .pre-modal-dot.is-active {
+      background: var(--brand-wine);
+      transform: scale(1.12);
+    }
+
+    .pre-modal-close {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid var(--border-soft);
+      background: var(--brand-nude-light);
+      color: var(--brand-wine-dark);
+      font-size: 1.3rem;
+      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .pre-modal-close:hover {
+      background: var(--brand-wine);
+      border-color: var(--brand-wine);
+      color: #FFFFFF;
+    }
+
+    .pre-step {
+      display: none;
+    }
+
+    .pre-step.is-active {
+      display: block;
+    }
+
+    .pre-step h3 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      color: var(--brand-wine-dark);
+      margin-bottom: 8px;
+    }
+
+    .pre-step-desc {
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+      margin-bottom: 18px;
+    }
+
+    .pre-label {
+      display: block;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+
+    .pre-select,
+    .pre-input {
+      width: 100%;
+      min-height: 46px;
+      padding: 11px 14px;
+      border-radius: 14px;
+      border: 1px solid var(--border-soft);
+      background: var(--brand-nude-light);
+      color: var(--ink);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.92rem;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .pre-select:focus,
+    .pre-input:focus {
+      background: var(--bg-white);
+      border-color: var(--brand-wine);
+    }
+
+    .pre-field {
+      margin-bottom: 14px;
+    }
+
+    .pre-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-bottom: 16px;
+    }
+
+    .pre-chip {
+      display: inline-flex;
+      align-items: center;
+      min-height: 38px;
+      padding: 8px 14px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--brand-nude);
+      background: var(--brand-nude-light);
+      color: var(--brand-wine-dark);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .pre-chip:hover {
+      border-color: var(--brand-wine);
+      background: var(--brand-nude-soft);
+    }
+
+    .pre-chip.is-selected {
+      background: var(--brand-wine);
+      border-color: var(--brand-wine);
+      color: #FFFFFF;
+    }
+
+    .pre-error {
+      min-height: 20px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--brand-wine);
+      margin-bottom: 12px;
+    }
+
+    /* Animações suaves */
+    @keyframes float-soft {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-4px); }
+    }
+
+    @keyframes float-soft-badge {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-3px); }
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 0.6s ease var(--reveal-delay, 0ms),
+                  transform 0.6s ease var(--reveal-delay, 0ms),
+                  box-shadow 0.3s ease, border-color 0.3s ease;
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .service-card.featured:hover {
+      box-shadow: 0 22px 42px -16px rgba(122, 52, 60, 0.36);
+    }
+
+    .service-card.featured {
+      animation: float-soft 6s ease-in-out infinite;
+    }
+
+    .service-card.featured:nth-child(2) {
+      animation-delay: 0.9s;
+    }
+
+    .service-card.featured:nth-child(3) {
+      animation-delay: 1.8s;
+    }
+
+    .hero-badge {
+      animation: float-soft-badge 7s ease-in-out infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+
+      .service-card.featured, .hero-badge {
+        animation: none !important;
+      }
+
+      .portrait-card:hover .portrait-frame img,
+      .portrait-frame img {
+        transform: none !important;
+        transition: none !important;
+      }
+    }
+
+    /* Botão flutuante WhatsApp */
+    .whatsapp-float {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 60;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: var(--whatsapp);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 12px 26px -6px rgba(37, 211, 102, 0.7);
+      transition: transform 0.22s ease, background-color 0.22s ease;
+    }
+
+    .whatsapp-float:hover {
+      background: var(--whatsapp-dark);
+      transform: translateY(-3px) scale(1.04);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Símbolo geométrico de salvaguarda (ativo apenas se a imagem falhar ao carregar) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <g id="mandala-emblem" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round">
+        <polygon points="50,8 61,20 77,17 81,33 96,40 90,55 98,70 84,79 83,95 67,95 57,108 43,108 33,95 17,95 16,79 2,70 10,55 4,40 19,33 23,17 39,20" transform="translate(0,-6) scale(0.92)" />
+        <polygon points="50,24 66,52 50,82 34,52" />
+        <line x1="50" y1="8" x2="50" y2="96" />
+        <line x1="12" y1="31" x2="88" y2="75" />
+        <line x1="88" y1="31" x2="12" y2="75" />
+        <polygon points="50,14 82,34 82,72 50,92 18,72 18,34" />
+      </g>
+    </defs>
+  </svg>
+
+  <!-- Marca d'água com logo-1 -->
+  <div class="bg-watermark" aria-hidden="true">
+    <img src="logo-1.png" data-candidates="logo-1.png,logo-1.jpg,logo-1-transparente.png,logo-1" alt="" onerror="tryLogoFallback(this)" />
+    <svg viewBox="0 0 100 104" role="presentation">
+      <use href="#mandala-emblem"></use>
+    </svg>
+  </div>
+
+  <!-- ==================== 1. TOPO ==================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-top-row">
+        <a href="#inicio" class="brand" aria-label="Instituto Marina Feld Estética e Saúde">
+          <span class="brand-logo-wrap">
+            <img src="logo-2.png" data-candidates="logo-2.png,logo-2.jpg,logo-2" alt="Logo do Instituto Marina Feld Estética e Saúde" onerror="tryLogoFallback(this)" />
+            <svg viewBox="0 0 100 104" aria-hidden="true">
+              <use href="#mandala-emblem"></use>
+            </svg>
+          </span>
+          <div class="brand-text">
+            <p class="brand-title">Instituto Marina Feld</p>
+            <p class="brand-sub">Estética e Saúde</p>
+          </div>
+        </a>
+      </div>
+
+      <nav class="quick-nav" aria-label="Acesso rápido">
+        <a href="#servicos" class="quick-nav-link" data-nav="servicos">Serviços</a>
+        <a href="#queixas" class="quick-nav-link" data-nav="queixas">O que te incomoda?</a>
+        <a href="#diferenciais" class="quick-nav-link" data-nav="diferenciais">Diferenciais</a>
+        <a href="#como-funciona" class="quick-nav-link" data-nav="como-funciona">Como funciona</a>
+        <a href="#localizacao" class="quick-nav-link" data-nav="localizacao">Localização</a>
+        <a href="#faq" class="quick-nav-link" data-nav="faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== 2. HERO ==================== -->
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1 class="hero-title">Harmonização que respeita quem <em>você é.</em></h1>
+
+          <div class="method-box">
+            <p class="method-box-title">Método Lapydare® — Harmonização Estrutural</p>
+            <p>Lapidar é revelar, não descaracterizar: naturalidade, equilíbrio e sofisticação, respeitando a essência e os traços de cada pessoa.</p>
+          </div>
+
+          <p class="hero-lead">
+            Há <strong>13 anos</strong> em Nova Mutum - MT, o <strong>Instituto Marina Feld Estética e Saúde</strong> une técnica, critério clínico e cuidado individualizado para valorizar sua identidade.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="https://wa.me/5565999530214?text=Ol%C3%A1%21%20Vim%20pelo%20site%20do%20Instituto%20Marina%20Feld%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o."
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn btn-primary">
+              <span>Agendar pelo WhatsApp</span>
+            </a>
+
+            <a href="#servicos" class="btn btn-outline">
+              <span>Conhecer serviços</span>
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <span>★ 4,8 no Google (64 avaliações)</span>
+            <span>13 anos de experiência</span>
+            <span>TOP Empresarial 2026</span>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <video autoplay muted loop playsinline
+                 poster="video-poster.jpg"
+                 aria-label="Procedimento estético facial com precisão e naturalidade no Instituto Marina Feld">
+            <source src="video_1.mp4" type="video/mp4" onerror="this.parentElement.parentElement.classList.add('video-failed')" />
+          </video>
+          <img class="hero-fallback-img"
+               src="video-poster.jpg"
+               alt="Atendimento de estética avançada facial em clínica sofisticada" />
+          <div class="hero-badge">
+            <div>
+              <strong>Método Lapydare® • 13 Anos</strong>
+              <small>Avaliação 4,8 no Google (64 avaliações)</small>
+            </div>
+            <span class="stars" aria-label="4,8 estrelas no Google">★★★★★</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. SERVIÇOS ==================== -->
+    <section id="servicos" class="section section-white">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Serviços Principais</span>
+          <h2>Tratamentos planejados para você</h2>
+          <p>Destaque para Harmonização Estrutural, Melasma e Emagrecimento, com indicação definida após avaliação.</p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Destaque 1: Harmonização Estrutural -->
+          <article class="service-card featured reveal">
+            <img class="service-img"
+                 src="https://images.unsplash.com/photo-1552693673-1bf958298935?auto=format&fit=crop&w=800&q=80"
+                 alt="Harmonização estrutural com foco em equilíbrio e naturalidade facial"
+                 loading="lazy" />
+            <div class="service-body">
+              <div>
+                <span class="service-tag">Destaque • Método Lapydare®</span>
+                <h3>Harmonização Estrutural</h3>
+                <p>Reestrutura o suporte facial com naturalidade e equilíbrio, preservando os traços que definem a sua essência.</p>
+              </div>
+              <a href="https://wa.me/5565999530214?text=Ol%C3%A1%21%20Vim%20pelo%20site%20do%20Instituto%20Marina%20Feld%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o."
+                 target="_blank" rel="noopener noreferrer" class="service-link">
+                Agendar pelo WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <!-- Destaque 2: Melasma -->
+          <article class="service-card featured reveal">
+            <img class="service-img"
+                 src="https://images.unsplash.com/photo-1596755389378-c31d21fd1273?auto=format&fit=crop&w=800&q=80"
+                 alt="Cuidado dermatológico e estético para controle e uniformização do melasma"
+                 loading="lazy" />
+            <div class="service-body">
+              <div>
+                <span class="service-tag">Destaque</span>
+                <h3>Melasma</h3>
+                <p>Controla e uniformiza manchas com protocolos contínuos e seguros, respeitando a sensibilidade da sua pele.</p>
+              </div>
+              <a href="https://wa.me/5565999530214?text=Ol%C3%A1%21%20Vim%20pelo%20site%20do%20Instituto%20Marina%20Feld%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o."
+                 target="_blank" rel="noopener noreferrer" class="service-link">
+                Agendar pelo WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <!-- Destaque 3: Emagrecimento -->
+          <article class="service-card featured reveal">
+            <img class="service-img"
+                 src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=800&q=80"
+                 alt="Protocolo de acompanhamento para emagrecimento e saúde estética"
+                 loading="lazy" />
+            <div class="service-body">
+              <div>
+                <span class="service-tag">Destaque</span>
+                <h3>Emagrecimento</h3>
+                <p>Apoia a redução de medidas e o cuidado corporal com acompanhamento estruturado e foco em saúde.</p>
+              </div>
+              <a href="https://wa.me/5565999530214?text=Ol%C3%A1%21%20Vim%20pelo%20site%20do%20Instituto%20Marina%20Feld%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o."
+                 target="_blank" rel="noopener noreferrer" class="service-link">
+                Agendar pelo WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <!-- Toxina botulínica -->
+          <article class="service-card reveal">
+            <img class="service-img"
+                 src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=800&q=80"
+                 alt="Aplicação estética de toxina botulínica para suavizar linhas de expressão"
+                 loading="lazy" />
+            <div class="service-body">
+              <div>
+                <h3>Toxina botulínica</h3>
+                <p>Suaviza linhas de expressão e previne marcas dinâmicas mantendo a expressividade natural do rosto.</p>
+              </div>
+              <a href="https://wa.me/5565999530214?text=Ol%C3%A1%21%20Vim%20pelo%20site%20do%20Instituto%20Marina%20Feld%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o."
+                 target="_blank" rel="noopener noreferrer" class="service-link">
+                Agendar pelo WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <!-- Laser Picos -->
+          <article class="service-card reveal">
+            <img class="service-img"
+                 src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=800&q=80"
+                 alt="Tecnologia Laser Picos para uniformidade e textura da pele"
+                 loading="lazy" />
+            <div class="service-body">
+              <div>
+                <h3>Laser Picos</h3>
+                <p>Melhora a textura e o tom da pele com tecnologia de alta precisão e recuperação ágil.</p>
+              </div>
+              <a href="https://wa.me/5565999530214?text=Ol%C3%A1%21%20Vim%20pelo%20site%20do%20Instituto%20Marina%20Feld%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o."
+                 target="_blank" rel="noopener noreferrer" class="service-link">
+                Agendar pelo WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <!-- Clareamento -->
+          <article class="service-card reveal">
+            <img class="service-img"
+                 src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80"
+                 alt="Procedimento estético de clareamento para brilho e uniformidade cutânea"
+                 loading="lazy" />
+            <div class="service-body">
+              <div>
+                <h3>Clareamento</h3>
+                <p>Devolve luminosidade e uniformidade às regiões escurecidas com protocolos personalizados.</p>
+              </div>
+              <a href="https://wa.me/5565999530214?text=Ol%C3%A1%21%20Vim%20pelo%20site%20do%20Instituto%20Marina%20Feld%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o."
+                 target="_blank" rel="noopener noreferrer" class="service-link">
+                Agendar pelo WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <!-- Preenchimento labial -->
+          <article class="service-card reveal">
+            <img class="service-img"
+                 src="https://images.unsplash.com/photo-1519415510236-718bdfcd89c8?auto=format&fit=crop&w=800&q=80"
+                 alt="Preenchimento labial para contorno, hidratação e proporção"
+                 loading="lazy" />
+            <div class="service-body">
+              <div>
+                <h3>Preenchimento labial</h3>
+                <p>Define o contorno, hidrata e harmoniza os lábios em sintonia com o restante da face.</p>
+              </div>
+              <a href="https://wa.me/5565999530214?text=Ol%C3%A1%21%20Vim%20pelo%20site%20do%20Instituto%20Marina%20Feld%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o."
+                 target="_blank" rel="noopener noreferrer" class="service-link">
+                Agendar pelo WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <!-- Ultrassom microfocado -->
+          <article class="service-card reveal">
+            <img class="service-img"
+                 src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80"
+                 alt="Ultrassom microfocado para estímulo de colágeno e firmeza da pele"
+                 loading="lazy" />
+            <div class="service-body">
+              <div>
+                <h3>Ultrassom microfocado</h3>
+                <p>Estimula o colágeno em camadas profundas e promove firmeza sem necessidade de cirurgia.</p>
+              </div>
+              <a href="https://wa.me/5565999530214?text=Ol%C3%A1%21%20Vim%20pelo%20site%20do%20Instituto%20Marina%20Feld%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o."
+                 target="_blank" rel="noopener noreferrer" class="service-link">
+                Agendar pelo WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <!-- Harmonização glútea -->
+          <article class="service-card reveal">
+            <img class="service-img"
+                 src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=800&q=80"
+                 alt="Harmonização glútea voltada a contorno e firmeza corporal"
+                 loading="lazy" />
+            <div class="service-body">
+              <div>
+                <h3>Harmonização glútea</h3>
+                <p>Aprimora o contorno e a firmeza corporal de forma gradual, segura e proporcional.</p>
+              </div>
+              <a href="https://wa.me/5565999530214?text=Ol%C3%A1%21%20Vim%20pelo%20site%20do%20Instituto%20Marina%20Feld%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o."
+                 target="_blank" rel="noopener noreferrer" class="service-link">
+                Agendar pelo WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <!-- Preenchimento de olheiras -->
+          <article class="service-card reveal">
+            <img class="service-img"
+                 src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=80"
+                 alt="Preenchimento de olheiras para suavizar a área abaixo dos olhos"
+                 loading="lazy" />
+            <div class="service-body">
+              <div>
+                <h3>Preenchimento de olheiras</h3>
+                <p>Suaviza a profundidade da região infraorbitária para um aspecto mais descansado e leve.</p>
+              </div>
+              <a href="https://wa.me/5565999530214?text=Ol%C3%A1%21%20Vim%20pelo%20site%20do%20Instituto%20Marina%20Feld%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o."
+                 target="_blank" rel="noopener noreferrer" class="service-link">
+                Agendar pelo WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <!-- Rinomodelação -->
+          <article class="service-card reveal">
+            <img class="service-img"
+                 src="https://images.unsplash.com/photo-1519415510236-718bdfcd89c8?auto=format&fit=crop&w=800&q=80"
+                 alt="Rinomodelação para ajuste sutil do perfil e simetria nasal"
+                 loading="lazy" />
+            <div class="service-body">
+              <div>
+                <h3>Rinomodelação</h3>
+                <p>Refina o dorso e o ângulo nasal sem cirurgia, valorizando o equilíbrio do perfil.</p>
+              </div>
+              <a href="https://wa.me/5565999530214?text=Ol%C3%A1%21%20Vim%20pelo%20site%20do%20Instituto%20Marina%20Feld%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o."
+                 target="_blank" rel="noopener noreferrer" class="service-link">
+                Agendar pelo WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <!-- Rejuvenescimento facial -->
+          <article class="service-card reveal">
+            <img class="service-img"
+                 src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80"
+                 alt="Rejuvenescimento facial com foco em viço, firmeza e vitalidade"
+                 loading="lazy" />
+            <div class="service-body">
+              <div>
+                <h3>Rejuvenescimento facial</h3>
+                <p>Combina técnicas para recuperar viço, firmeza e frescor sem alterar quem você é.</p>
+              </div>
+              <a href="https://wa.me/5565999530214?text=Ol%C3%A1%21%20Vim%20pelo%20site%20do%20Instituto%20Marina%20Feld%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o."
+                 target="_blank" rel="noopener noreferrer" class="service-link">
+                Agendar pelo WhatsApp
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. O QUE TE INCOMODA? ==================== -->
+    <section id="queixas" class="section section-nude">
+      <div class="section-bg-logo" aria-hidden="true">
+        <img src="logo-1.png" data-candidates="logo-1.png,logo-1.jpg,logo-1-transparente.png,logo-1" alt="" onerror="tryLogoFallback(this)" />
+        <svg viewBox="0 0 100 104" role="presentation">
+          <use href="#mandala-emblem"></use>
+        </svg>
+      </div>
+
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Escuta e Critério</span>
+          <h2>O que te incomoda?</h2>
+          <p>Soluções individualizadas para cada detalhe, sem transformar a pessoa em outra.</p>
+        </div>
+
+        <div class="concerns-grid">
+          <div class="concern-card reveal">
+            <div>
+              <h3>Ponta do nariz caída</h3>
+              <p>Avaliamos a sustentação e o ângulo nasal para elevar de forma sutil, mantendo a harmonia com o seu rosto.</p>
+            </div>
+            <button type="button"
+                    class="concern-cta"
+                    data-pre-area="Rosto"
+                    data-pre-queixa="Ponta do nariz caída">
+              Avaliar no pré-atendimento →
+            </button>
+          </div>
+
+          <div class="concern-card reveal">
+            <div>
+              <h3>Lábios finos</h3>
+              <p>Buscamos definição, hidratação e volume na medida certa, respeitando a proporção natural da boca.</p>
+            </div>
+            <button type="button"
+                    class="concern-cta"
+                    data-pre-area="Lábios"
+                    data-pre-queixa="Lábios finos">
+              Avaliar no pré-atendimento →
+            </button>
+          </div>
+
+          <div class="concern-card reveal">
+            <div>
+              <h3>Aparência de cansaço no olhar</h3>
+              <p>Tratamos a área ao redor dos olhos com critério para devolver leveza ao olhar sem artificialidade.</p>
+            </div>
+            <button type="button"
+                    class="concern-cta"
+                    data-pre-area="Olhar"
+                    data-pre-queixa="Aparência de cansaço no olhar">
+              Avaliar no pré-atendimento →
+            </button>
+          </div>
+
+          <div class="concern-card reveal">
+            <div>
+              <h3>Rugas marcadas</h3>
+              <p>Planejamos condutas para suavizar linhas acentuadas e cuidar da qualidade da pele com naturalidade.</p>
+            </div>
+            <button type="button"
+                    class="concern-cta"
+                    data-pre-area="Rosto"
+                    data-pre-queixa="Rugas marcadas">
+              Avaliar no pré-atendimento →
+            </button>
+          </div>
+        </div>
+
+        <div class="pre-atendimento-box reveal">
+          <h3>Não sabe por onde começar?</h3>
+          <p>Faça o pré-atendimento de 3 minutos: conte o que te incomoda e a gente já chega no WhatsApp com suas respostas prontas.</p>
+          <button type="button" id="openPreAtendimentoBtn" class="btn btn-primary">
+            <span>Iniciar meu pré-atendimento</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. POR QUE ESCOLHER O INSTITUTO ==================== -->
+    <section id="diferenciais" class="section section-white">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Autoridade e Reconhecimento</span>
+          <h2>Por que escolher o Instituto Marina Feld</h2>
+          <p>Sob a responsabilidade de <strong>Dr. Rudney Vunjão</strong> e <strong>Dra. hc Marina Feld</strong> — CONSULTÓRIO ESTÉTICA E OUTROS SERVIÇOS DE BELEZA.</p>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar-card reveal">
+            <div class="pillar-icon">4,8</div>
+            <h3>Avaliação 4,8 no Google</h3>
+            <p>Excelente avaliação com 64 opiniões de pacientes que destacam o cuidado, a ética e a segurança nos atendimentos.</p>
+          </div>
+
+          <div class="pillar-card reveal">
+            <div class="pillar-icon">13</div>
+            <h3>13 anos lapidando histórias</h3>
+            <p>Experiência consolidada em estética e saúde em Nova Mutum - MT, acompanhando trajetórias com responsabilidade.</p>
+          </div>
+
+          <div class="pillar-card reveal">
+            <div class="pillar-icon">LP</div>
+            <h3>Método Lapydare®</h3>
+            <p>Harmonização Estrutural que valoriza a naturalidade, o equilíbrio e a sofisticação sem descaracterizar.</p>
+          </div>
+
+          <div class="pillar-card reveal">
+            <div class="pillar-icon">★</div>
+            <h3>TOP Empresarial 2025 e Top of Mind 2026</h3>
+            <p>Reconhecido como TOP Empresarial 2025 e Melhor Clínica Estética de Nova Mutum — Top of Mind 2026.</p>
+          </div>
+
+          <div class="pillar-card reveal">
+            <div class="pillar-icon">01</div>
+            <h3>Atendimento individual</h3>
+            <p>Cada paciente recebe atenção exclusiva, escuta detalhada e acompanhamento alinhado ao seu momento.</p>
+          </div>
+
+          <div class="pillar-card reveal">
+            <div class="pillar-icon">✓</div>
+            <h3>Procedimentos com avaliação</h3>
+            <p>Todo tratamento parte de uma avaliação técnica prévia para indicar apenas o que é seguro e adequado.</p>
+          </div>
+        </div>
+
+        <!-- Casal Lapidador & Equipe (fotos com vinheta escura compatível) -->
+        <div class="team-showcase reveal">
+          <div class="team-showcase-header">
+            <span class="section-kicker">Casal Lapidador &amp; Equipe</span>
+            <h3>Dr. Rudney Vunjão, Dra. hc Marina Feld e Fernanda</h3>
+            <p>Juntos formam o Casal Lapidador, criadores do Método Lapydare®, uma abordagem exclusiva de harmonização estrutural.</p>
+          </div>
+
+          <div class="team-portraits-grid">
+            <article class="portrait-card">
+              <div class="portrait-frame">
+                <img src="rudney.png" data-candidates="rudney.png,rudney.jpg,rudney" alt="Dr. Rudney Vunjão, criador do Método Lapydare®" loading="lazy" onerror="tryLogoFallback(this)" />
+              </div>
+              <div class="portrait-body">
+                <div>
+                  <span class="portrait-role">Casal Lapidador • Método Lapydare®</span>
+                  <h4>Dr. Rudney Vunjão</h4>
+                  <p>Co-criador do Método Lapydare®, com foco em precisão anatômica, equilíbrio e harmonização estrutural.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="portrait-card">
+              <div class="portrait-frame">
+                <img src="marina.png" data-candidates="marina.png,marina.jpg,marina" alt="Dra. hc Marina Feld, criadora do Método Lapydare®" loading="lazy" onerror="tryLogoFallback(this)" />
+              </div>
+              <div class="portrait-body">
+                <div>
+                  <span class="portrait-role">Casal Lapidador • Método Lapydare®</span>
+                  <h4>Dra. hc Marina Feld</h4>
+                  <p>Co-criadora do Método Lapydare®, unindo 13 anos de experiência, sensibilidade estética e naturalidade.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="portrait-card">
+              <div class="portrait-frame">
+                <img src="fernanda.png" data-candidates="fernanda.png,fernanda.jpg,fernanda" alt="Fernanda — Equipe Instituto Marina Feld" loading="lazy" onerror="tryLogoFallback(this)" />
+              </div>
+              <div class="portrait-body">
+                <div>
+                  <span class="portrait-role">Equipe Instituto Marina Feld</span>
+                  <h4>Fernanda</h4>
+                  <p>Atendimento acolhedor e acompanhamento próximo para garantir uma experiência segura e tranquila.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Matéria no Portal Live -->
+        <div class="press-card reveal">
+          <div class="press-media-wrap">
+            <img src="portal-live.jpg"
+                 data-candidates="portal-live.jpg,portal-live.png,portal-live"
+                 alt="Matéria no Portal Live com Dr. Rudney Vunjão e Dra. hc Marina Feld sobre o Método Lapydare®"
+                 loading="lazy"
+                 onerror="tryLogoFallback(this)" />
+          </div>
+          <div class="press-content">
+            <span class="press-kicker">Matéria no Portal Live</span>
+            <h3>Casal Lapidador &amp; Método Lapydare®</h3>
+            <p>
+              <strong>Dr. Rudney Vunjão</strong> e <strong>Dra. hc Marina Feld</strong> formam o <strong>Casal Lapidador</strong>, criadores do <strong>Método Lapydare®</strong>, uma abordagem exclusiva de harmonização estrutural voltada a revelar traços com naturalidade, equilíbrio e posicionamento.
+            </p>
+            <a href="https://www.instagram.com/p/Dat07ztxRTL/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn btn-primary">
+              <span>Ver matéria no Portal Live</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Destaque: Ganhador do TOP empresarial 2026 + logo-top-empresarial-2026 + logo-2 + Equipe -->
+        <div class="highlight-banner reveal">
+          <div class="highlight-top-row">
+            <div class="award-badge-wrap">
+              <div class="award-logo-box">
+                <img src="logo-top-empresarial-2026.png"
+                     data-candidates="logo-top-empresarial-2026.png,logo-top-empresarial-2026.jpg,logo-top-empresarial-2026"
+                     alt="Logo da premiação TOP Empresarial 2026"
+                     onerror="tryLogoFallback(this)" />
+                <span class="award-fallback-label">TOP<br>EMPRESARIAL<br>2026</span>
+              </div>
+              <div class="emblem-badge-box">
+                <img src="logo-2.png" data-candidates="logo-2.png,logo-2.jpg,logo-2" alt="Logo oficial Instituto Marina Feld" onerror="tryLogoFallback(this)" />
+                <svg viewBox="0 0 100 104" aria-hidden="true">
+                  <use href="#mandala-emblem"></use>
+                </svg>
+              </div>
+              <div>
+                <p class="award-title">Ganhador do TOP empresarial 2026</p>
+                <p class="award-sub">CONSULTÓRIO ESTÉTICA E OUTROS SERVIÇOS DE BELEZA • INSTITUTO MARINA FELD</p>
+              </div>
+            </div>
+
+            <a href="https://wa.me/5565999530214?text=Ol%C3%A1%21%20Vim%20pelo%20site%20do%20Instituto%20Marina%20Feld%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o."
+               target="_blank" rel="noopener noreferrer" class="btn btn-nude">
+              <span>Agendar pelo WhatsApp</span>
+            </a>
+          </div>
+
+          <div class="team-highlights-row">
+            <span class="team-highlights-label">Destaques da equipe no Instagram e YouTube:</span>
+            <div class="team-links">
+              <a href="https://www.instagram.com/stories/highlights/18007998347164760/"
+                 target="_blank" rel="noopener noreferrer" class="btn btn-outline-light team-btn">
+                Dr. Rudney
+              </a>
+              <a href="https://www.instagram.com/stories/highlights/18003519128526730/"
+                 target="_blank" rel="noopener noreferrer" class="btn btn-outline-light team-btn">
+                Mariana
+              </a>
+              <a href="https://www.instagram.com/stories/highlights/18008761799154109/"
+                 target="_blank" rel="noopener noreferrer" class="btn btn-outline-light team-btn">
+                Fernanda
+              </a>
+              <a href="https://www.youtube.com/channel/UCmBIgyfrL-pcJS_GS0BNG2A"
+                 target="_blank" rel="noopener noreferrer" class="btn btn-outline-light team-btn">
+                YouTube • Mariana
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. COMO FUNCIONA ==================== -->
+    <section id="como-funciona" class="section section-nude">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Passo a Passo</span>
+          <h2>Como funciona</h2>
+          <p>Um processo claro e acolhedor do primeiro contato ao seu plano de cuidado.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card reveal">
+            <span class="step-number">1</span>
+            <h3>Chame no WhatsApp</h3>
+            <p>Entre em contato pelo +55 65 99953-0214 e agende o melhor dia e horário para o seu atendimento.</p>
+          </div>
+
+          <div class="step-card reveal">
+            <span class="step-number">2</span>
+            <h3>Faça a avaliação</h3>
+            <p>Conversamos sobre seus objetivos, queixas e histórico para realizar uma avaliação individualizada.</p>
+          </div>
+
+          <div class="step-card reveal">
+            <span class="step-number">3</span>
+            <h3>Monte seu plano de tratamento</h3>
+            <p>Definimos juntos um plano sob medida, priorizando segurança, naturalidade e resultados consistentes.</p>
+          </div>
+        </div>
+
+        <div class="steps-cta reveal">
+          <a href="https://wa.me/5565999530214?text=Ol%C3%A1%21%20Vim%20pelo%20site%20do%20Instituto%20Marina%20Feld%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o."
+             target="_blank"
+             rel="noopener noreferrer"
+             class="btn btn-primary">
+            <span>Agendar pelo WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. HORÁRIO E LOCALIZAÇÃO ==================== -->
+    <section id="localizacao" class="section section-white">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Atendimento Presencial</span>
+          <h2>Horário e localização</h2>
+          <p>Instituto Marina Feld Estética e Saúde em Nova Mutum - MT.</p>
+        </div>
+
+        <div class="info-grid">
+          <div class="info-card reveal">
+            <div>
+              <h3>Horário de funcionamento</h3>
+              <p class="info-line">
+                <strong>Segunda a sexta:</strong> 8h às 11h e 13h às 18h
+              </p>
+              <p class="info-note">Atendimento com hora marcada para garantir cuidado individual e pontualidade.</p>
+            </div>
+
+            <div>
+              <a href="https://wa.me/5565999530214?text=Ol%C3%A1%21%20Vim%20pelo%20site%20do%20Instituto%20Marina%20Feld%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o."
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 class="btn btn-primary btn-full">
+                <span>Agendar pelo WhatsApp</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="info-card reveal">
+            <div>
+              <h3>Endereço</h3>
+              <p class="info-line">
+                <strong>R. das Mangueiras, 130N, Bairro Jardim das Orquídeas, Nova Mutum - MT, CEP 78452-013</strong>
+              </p>
+              <p class="info-note">Abra o mapa para traçar a rota exata até o Instituto.</p>
+            </div>
+
+            <div>
+              <a href="https://maps.app.goo.gl/UMJGPpXHiFqKR2waA"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 class="btn btn-outline btn-full">
+                <span>Abrir no Google Maps</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 8. PERGUNTAS FREQUENTES ==================== -->
+    <section id="faq" class="section section-nude">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Tire suas Dúvidas</span>
+          <h2>Perguntas frequentes</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item reveal">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Como funciona o Método Lapydare®?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>É a nossa Harmonização Estrutural voltada a lapidar e revelar a beleza natural de cada pessoa, com equilíbrio e sofisticação, sem descaracterizar.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>É preciso passar por avaliação antes dos procedimentos?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Sim. Todos os procedimentos são indicados após avaliação individual para definir o plano mais seguro e adequado ao seu caso.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Qual é o horário de atendimento do Instituto?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Atendemos de segunda a sexta-feira, das 8h às 11h e das 13h às 18h.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Como agendo uma avaliação?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Clique em qualquer botão de WhatsApp da página para falar diretamente com nossa equipe pelo número +55 65 99953-0214.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 9. RODAPÉ ==================== -->
+  <footer id="contato" class="site-footer">
+    <div class="footer-bg-logo" aria-hidden="true">
+      <img src="logo-1.png" data-candidates="logo-1.png,logo-1.jpg,logo-1-transparente.png,logo-1" alt="" onerror="tryLogoFallback(this)" />
+      <svg viewBox="0 0 100 104" role="presentation">
+        <use href="#mandala-emblem"></use>
+      </svg>
+    </div>
+
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-row">
+            <span class="footer-logo-wrap">
+              <img src="logo-2.png" data-candidates="logo-2.png,logo-2.jpg,logo-2" alt="Logo Instituto Marina Feld Estética e Saúde" onerror="tryLogoFallback(this)" />
+              <svg viewBox="0 0 100 104" aria-hidden="true">
+                <use href="#mandala-emblem"></use>
+              </svg>
+            </span>
+            <div>
+              <p class="footer-title">Instituto Marina Feld Estética e Saúde</p>
+              <p class="footer-subtitle">Dr. Rudney Vunjão e Dra. hc Marina Feld</p>
+            </div>
+          </div>
+
+          <p class="footer-text">Endereço: R. das Mangueiras, 130N, Bairro Jardim das Orquídeas, Nova Mutum - MT, CEP 78452-013</p>
+          <p class="footer-text">WhatsApp: +55 65 99953-0214</p>
+          <p class="footer-text">E-mail: institutomarinafeld@gmail.com</p>
+          <p class="footer-text">Instagram: @institutomarinafeldestetica</p>
+        </div>
+
+        <div class="footer-links">
+          <a href="https://wa.me/5565999530214?text=Ol%C3%A1%21%20Vim%20pelo%20site%20do%20Instituto%20Marina%20Feld%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o."
+             target="_blank"
+             rel="noopener noreferrer"
+             class="btn btn-nude">
+            <span>Agendar pelo WhatsApp</span>
+          </a>
+
+          <a href="https://www.instagram.com/institutomarinafeldestetica/"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="btn btn-outline-light">
+            <span>@institutomarinafeldestetica</span>
+          </a>
+
+          <a href="https://www.youtube.com/channel/UCmBIgyfrL-pcJS_GS0BNG2A"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="btn btn-outline-light">
+            <span>YouTube • Mariana Feld</span>
+          </a>
+
+          <a href="https://www.facebook.com/InstitutoMarinaFeld/"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="btn btn-outline-light">
+            <span>Facebook</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="current-year">2026</span> Instituto Marina Feld Estética e Saúde. Todos os direitos reservados.</p>
+        <p>R. das Mangueiras, 130N, Jardim das Orquídeas, Nova Mutum - MT • CEP 78452-013</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal de Pré-Atendimento (3 passos) -->
+  <div id="preAtendimentoModal"
+       class="pre-modal-backdrop"
+       role="dialog"
+       aria-modal="true"
+       aria-labelledby="preModalTitle"
+       aria-hidden="true">
+    <div class="pre-modal-card">
+      <div class="pre-modal-top">
+        <div class="pre-modal-top-left">
+          <button type="button" id="preBackBtn" class="pre-modal-back" aria-label="Voltar" hidden>‹</button>
+        </div>
+
+        <div class="pre-modal-dots" aria-label="Etapas do pré-atendimento">
+          <span class="pre-modal-dot is-active" data-dot="1"></span>
+          <span class="pre-modal-dot" data-dot="2"></span>
+          <span class="pre-modal-dot" data-dot="3"></span>
+        </div>
+
+        <button type="button" id="preCloseBtn" class="pre-modal-close" aria-label="Fechar pré-atendimento">×</button>
+      </div>
+
+      <!-- Passo 1 -->
+      <div id="preStep1" class="pre-step is-active">
+        <h3 id="preModalTitle">Qual área você deseja cuidar?</h3>
+        <p class="pre-step-desc">Selecione a área de maior interesse para direcionar suas opções.</p>
+
+        <div class="pre-field">
+          <label for="preAreaSelect" class="pre-label">Área de interesse</label>
+          <select id="preAreaSelect" class="pre-select">
+            <option value="">Selecione uma opção</option>
+            <option value="Rosto">Rosto</option>
+            <option value="Pele / Melasma">Pele / Melasma</option>
+            <option value="Corpo / Emagrecimento">Corpo / Emagrecimento</option>
+            <option value="Lábios">Lábios</option>
+            <option value="Olhar">Olhar</option>
+            <option value="Ainda não sei, quero uma avaliação">Ainda não sei, quero uma avaliação</option>
+          </select>
+        </div>
+
+        <p id="preErrorStep1" class="pre-error" role="alert"></p>
+
+        <button type="button" id="preNextStep1" class="btn btn-primary btn-full">
+          <span>Continuar</span>
+        </button>
+      </div>
+
+      <!-- Passo 2 -->
+      <div id="preStep2" class="pre-step">
+        <h3 id="preStep2Title">O que mais te incomoda?</h3>
+        <p class="pre-step-desc">Selecione as opções principais.</p>
+
+        <div id="preChipsContainer" class="pre-chips" role="group" aria-label="Opções do que incomoda"></div>
+
+        <p id="preErrorStep2" class="pre-error" role="alert"></p>
+
+        <button type="button" id="preNextStep2" class="btn btn-primary btn-full">
+          <span>Continuar</span>
+        </button>
+      </div>
+
+      <!-- Passo 3 -->
+      <div id="preStep3" class="pre-step">
+        <h3>Quase lá! Como podemos te contatar?</h3>
+        <p class="pre-step-desc">Na próxima etapa, você vai direto para o WhatsApp da clínica com suas respostas prontas.</p>
+
+        <div class="pre-field">
+          <label for="preNameInput" class="pre-label">Nome completo</label>
+          <input type="text" id="preNameInput" class="pre-input" placeholder="Seu nome" autocomplete="name" />
+        </div>
+
+        <div class="pre-field">
+          <label for="prePhoneInput" class="pre-label">WhatsApp</label>
+          <input type="tel" id="prePhoneInput" class="pre-input" placeholder="(65) 90000-0000" autocomplete="tel" />
+        </div>
+
+        <p id="preErrorStep3" class="pre-error" role="alert"></p>
+
+        <button type="button" id="preSubmitBtn" class="btn btn-primary btn-full">
+          <span>Enviar pelo WhatsApp</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Botão flutuante WhatsApp -->
+  <a href="https://wa.me/5565999530214?text=Ol%C3%A1%21%20Vim%20pelo%20site%20do%20Instituto%20Marina%20Feld%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o."
+     target="_blank"
+     rel="noopener noreferrer"
+     class="whatsapp-float"
+     aria-label="Agendar pelo WhatsApp"
+     title="Agendar pelo WhatsApp">
+    <svg width="26" height="26" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+      <path d="M16 3C8.82 3 3 8.82 3 16c0 2.3.6 4.55 1.74 6.53L3 29l6.65-1.72A12.93 12.93 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3zm0 23.8c-2.05 0-4.06-.55-5.81-1.59l-.42-.25-3.95 1.02 1.05-3.85-.27-.44A10.74 10.74 0 0 1 5.2 16C5.2 10.05 10.05 5.2 16 5.2S26.8 10.05 26.8 16 21.95 26.8 16 26.8zm5.92-8.05c-.32-.16-1.92-.95-2.22-1.06-.3-.11-.52-.16-.74.16-.22.32-.85 1.06-1.04 1.28-.19.21-.38.24-.7.08-.32-.16-1.36-.5-2.59-1.6-.96-.86-1.6-1.92-1.79-2.24-.19-.32-.02-.49.14-.65.14-.14.32-.38.48-.57.16-.19.21-.32.32-.54.11-.21.05-.4-.03-.56-.08-.16-.74-1.78-1.01-2.44-.27-.64-.54-.55-.74-.56h-.63c-.21 0-.56.08-.85.4-.3.32-1.12 1.09-1.12 2.66s1.15 3.09 1.31 3.3c.16.21 2.26 3.45 5.47 4.84.76.33 1.36.53 1.82.68.77.24 1.47.21 2.02.13.62-.09 1.92-.78 2.19-1.54.27-.75.27-1.4.19-1.54-.08-.13-.3-.21-.62-.37z"/>
+    </svg>
+  </a>
+
+  <script>
+    // Tenta variações de nome caso o arquivo esteja sem extensão ou com outra extensão (.jpg/.png)
+    function tryLogoFallback(img) {
+      var list = (img.getAttribute('data-candidates') || '').split(',');
+      var idx = parseInt(img.getAttribute('data-cand-idx') || '0', 10) + 1;
+      while (idx < list.length && (!list[idx] || list[idx].trim() === img.getAttribute('src'))) {
+        idx++;
+      }
+      if (idx < list.length && list[idx].trim()) {
+        img.setAttribute('data-cand-idx', String(idx));
+        img.src = list[idx].trim();
+      } else if (img.parentElement) {
+        img.parentElement.classList.add('img-failed');
+      }
+    }
+
+    var yearEl = document.getElementById('current-year');
+    if (yearEl) {
+      yearEl.textContent = new Date().getFullYear();
+    }
+
+    // Revelação suave ao rolar a página
+    var revealEls = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      var revealObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08 });
+
+      revealEls.forEach(function (el) {
+        revealObserver.observe(el);
+      });
+    } else {
+      revealEls.forEach(function (el) {
+        el.classList.add('is-visible');
+      });
+    }
+
+    // Destaque da navegação rápida conforme a seção visível
+    var navLinks = document.querySelectorAll('.quick-nav-link');
+    var sections = document.querySelectorAll('section[id]');
+
+    function updateActiveNav() {
+      var currentId = '';
+      var offset = window.innerWidth >= 1024 ? 130 : 165;
+      sections.forEach(function (sec) {
+        var top = sec.getBoundingClientRect().top;
+        if (top <= offset) {
+          currentId = sec.getAttribute('id');
+        }
+      });
+
+      navLinks.forEach(function (link) {
+        var target = link.getAttribute('data-nav');
+        if (target && target === currentId) {
+          link.classList.add('active');
+          link.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'nearest' });
+        } else {
+          link.classList.remove('active');
+        }
+      });
+    }
+
+    window.addEventListener('scroll', updateActiveNav, { passive: true });
+    updateActiveNav();
+
+    // Acordeão das perguntas frequentes
+    var faqButtons = document.querySelectorAll('.faq-question');
+    faqButtons.forEach(function (button) {
+      button.addEventListener('click', function () {
+        var item = button.closest('.faq-item');
+        var answer = item.querySelector('.faq-answer');
+        var isOpen = item.classList.contains('open');
+
+        document.querySelectorAll('.faq-item.open').forEach(function (openItem) {
+          openItem.classList.remove('open');
+          openItem.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+          openItem.querySelector('.faq-answer').style.maxHeight = null;
+        });
+
+        if (!isOpen) {
+          item.classList.add('open');
+          button.setAttribute('aria-expanded', 'true');
+          answer.style.maxHeight = answer.scrollHeight + 'px';
+        }
+      });
+    });
+
+    // Pré-atendimento em 3 passos (seção #queixas)
+    (function () {
+      var modal = document.getElementById('preAtendimentoModal');
+      var openBtn = document.getElementById('openPreAtendimentoBtn');
+      var closeBtn = document.getElementById('preCloseBtn');
+      var backBtn = document.getElementById('preBackBtn');
+      var step1El = document.getElementById('preStep1');
+      var step2El = document.getElementById('preStep2');
+      var step3El = document.getElementById('preStep3');
+      var step2TitleEl = document.getElementById('preStep2Title');
+      var areaSelect = document.getElementById('preAreaSelect');
+      var chipsContainer = document.getElementById('preChipsContainer');
+      var nextStep1Btn = document.getElementById('preNextStep1');
+      var nextStep2Btn = document.getElementById('preNextStep2');
+      var submitBtn = document.getElementById('preSubmitBtn');
+      var nameInput = document.getElementById('preNameInput');
+      var phoneInput = document.getElementById('prePhoneInput');
+      var err1 = document.getElementById('preErrorStep1');
+      var err2 = document.getElementById('preErrorStep2');
+      var err3 = document.getElementById('preErrorStep3');
+      var dots = document.querySelectorAll('.pre-modal-dot');
+      var concernButtons = document.querySelectorAll('.concern-cta[data-pre-area]');
+
+      var areaConfig = {
+        'Rosto': {
+          title: 'O que mais te incomoda no seu rosto?',
+          options: [
+            'Ponta do nariz caída',
+            'Lábios finos',
+            'Rugas marcadas',
+            'Aparência de cansaço no olhar',
+            'Flacidez e perda de viço',
+            'Quero uma avaliação completa'
+          ]
+        },
+        'Pele / Melasma': {
+          title: 'O que mais te incomoda na sua pele?',
+          options: [
+            'Manchas ou melasma',
+            'Pele muito oleosa ou poros abertos',
+            'Vermelhidão',
+            'Flacidez e perda de viço',
+            'Acne ativa ou cicatrizes',
+            'Quero uma avaliação de pele completa'
+          ]
+        },
+        'Corpo / Emagrecimento': {
+          title: 'O que mais te incomoda no seu corpo?',
+          options: [
+            'Gordura localizada',
+            'Flacidez corporal',
+            'Harmonização glútea',
+            'Quero uma avaliação corporal completa'
+          ]
+        },
+        'Lábios': {
+          title: 'O que mais te incomoda nos seus lábios?',
+          options: [
+            'Lábios finos',
+            'Falta de contorno',
+            'Ressecamento',
+            'Quero uma avaliação'
+          ]
+        },
+        'Olhar': {
+          title: 'O que mais te incomoda no seu olhar?',
+          options: [
+            'Olheiras',
+            'Aparência de cansaço no olhar',
+            'Rugas ao redor dos olhos',
+            'Quero uma avaliação'
+          ]
+        },
+        'Ainda não sei, quero uma avaliação': {
+          title: 'O que mais te incomoda?',
+          options: [
+            'Manchas',
+            'Rugas',
+            'Flacidez',
+            'Emagrecimento',
+            'Quero uma avaliação completa'
+          ]
+        }
+      };
+
+      var currentStep = 1;
+      var selectedConcerns = [];
+
+      function clearErrors() {
+        err1.textContent = '';
+        err2.textContent = '';
+        err3.textContent = '';
+      }
+
+      function setStep(step) {
+        currentStep = step;
+        clearErrors();
+
+        step1El.classList.toggle('is-active', step === 1);
+        step2El.classList.toggle('is-active', step === 2);
+        step3El.classList.toggle('is-active', step === 3);
+
+        backBtn.hidden = step === 1;
+
+        dots.forEach(function (dot) {
+          var dotNum = parseInt(dot.getAttribute('data-dot'), 10);
+          dot.classList.toggle('is-active', dotNum === step);
+        });
+      }
+
+      function renderChips(area, preselected) {
+        var cfg = areaConfig[area];
+        step2TitleEl.textContent = cfg ? cfg.title : 'O que mais te incomoda?';
+        var options = cfg ? cfg.options : [];
+        selectedConcerns = [];
+
+        if (preselected && options.indexOf(preselected) !== -1) {
+          selectedConcerns.push(preselected);
+        }
+
+        chipsContainer.innerHTML = '';
+        options.forEach(function (opt) {
+          var chip = document.createElement('button');
+          chip.type = 'button';
+          chip.className = 'pre-chip' + (selectedConcerns.indexOf(opt) !== -1 ? ' is-selected' : '');
+          chip.textContent = opt;
+          chip.setAttribute('aria-pressed', selectedConcerns.indexOf(opt) !== -1 ? 'true' : 'false');
+
+          chip.addEventListener('click', function () {
+            var pos = selectedConcerns.indexOf(opt);
+            if (pos !== -1) {
+              selectedConcerns.splice(pos, 1);
+              chip.classList.remove('is-selected');
+              chip.setAttribute('aria-pressed', 'false');
+            } else {
+              selectedConcerns.push(opt);
+              chip.classList.add('is-selected');
+              chip.setAttribute('aria-pressed', 'true');
+            }
+            err2.textContent = '';
+          });
+
+          chipsContainer.appendChild(chip);
+        });
+      }
+
+      function openModal(presetArea, presetConcern) {
+        clearErrors();
+        nameInput.value = '';
+        phoneInput.value = '';
+
+        if (presetArea && areaConfig[presetArea]) {
+          areaSelect.value = presetArea;
+          renderChips(presetArea, presetConcern || '');
+          setStep(2);
+        } else {
+          areaSelect.value = '';
+          chipsContainer.innerHTML = '';
+          selectedConcerns = [];
+          setStep(1);
+        }
+
+        modal.classList.add('is-open');
+        modal.setAttribute('aria-hidden', 'false');
+      }
+
+      function closeModal() {
+        modal.classList.remove('is-open');
+        modal.setAttribute('aria-hidden', 'true');
+        clearErrors();
+      }
+
+      if (openBtn) {
+        openBtn.addEventListener('click', function () {
+          openModal('', '');
+        });
+      }
+
+      concernButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var area = btn.getAttribute('data-pre-area') || '';
+          var queixa = btn.getAttribute('data-pre-queixa') || '';
+          openModal(area, queixa);
+        });
+      });
+
+      areaSelect.addEventListener('change', function () {
+        err1.textContent = '';
+        if (areaSelect.value) {
+          renderChips(areaSelect.value, '');
+        } else {
+          chipsContainer.innerHTML = '';
+          selectedConcerns = [];
+        }
+      });
+
+      nextStep1Btn.addEventListener('click', function () {
+        if (!areaSelect.value) {
+          err1.textContent = 'Escolha uma área para continuar.';
+          return;
+        }
+        if (chipsContainer.children.length === 0) {
+          renderChips(areaSelect.value, '');
+        }
+        setStep(2);
+      });
+
+      nextStep2Btn.addEventListener('click', function () {
+        if (selectedConcerns.length === 0) {
+          err2.textContent = 'Selecione pelo menos uma opção.';
+          return;
+        }
+        setStep(3);
+      });
+
+      backBtn.addEventListener('click', function () {
+        if (currentStep === 2) {
+          setStep(1);
+        } else if (currentStep === 3) {
+          setStep(2);
+        }
+      });
+
+      submitBtn.addEventListener('click', function () {
+        var nome = (nameInput.value || '').trim();
+        var whatsappRaw = (phoneInput.value || '').trim();
+        var digits = whatsappRaw.replace(/\D/g, '');
+
+        if (!nome || digits.length < 10) {
+          err3.textContent = 'Preencha seu nome e um WhatsApp válido.';
+          return;
+        }
+
+        var area = areaSelect.value;
+        var queixasTexto = selectedConcerns.join(', ');
+        var mensagem = 'Olá! Vim pelo site do Instituto Marina Feld e fiz o pré-atendimento. Nome: ' + nome + ' WhatsApp: ' + whatsappRaw + ' Área: ' + area + ' O que me incomoda: ' + queixasTexto + ' Quero agendar uma avaliação.';
+        var url = 'https://wa.me/5565999530214?text=' + encodeURIComponent(mensagem);
+
+        window.open(url, '_blank', 'noopener,noreferrer');
+        closeModal();
+      });
+
+      closeBtn.addEventListener('click', closeModal);
+
+      modal.addEventListener('click', function (e) {
+        if (e.target === modal) {
+          closeModal();
+        }
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && modal.classList.contains('is-open')) {
+          closeModal();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
